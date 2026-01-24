@@ -2,6 +2,7 @@
 
 A real-time 3D lunar lander simulation focused on realistic physics, precision controls, and efficient collision detection over uneven terrain.
 
+
 **Features**
 
 Physics-based flight: Simulates lunar gravity, momentum, and thrust-based navigation
@@ -14,6 +15,7 @@ Uneven terrain interaction: Ray–plane intersection for precise lander–terrai
 
 Real-time rendering: Dynamic lighting and custom shaders
 
+
 **Tech Stack**
 
 openFrameworks – Application structure, input handling, high-level rendering 
@@ -21,6 +23,7 @@ openFrameworks – Application structure, input handling, high-level rendering
 OpenGL – Custom shaders, vertex buffers (VBOs), real-time lighting
 
 GLM – Vector/matrix math and geometric calculations
+
 
 **Controls**
 
@@ -35,6 +38,7 @@ Clone this repository into the apps directory
 Open the project in your IDE or build via openFrameworks tooling
 
 Run the application
+
 
 **Project Goals**
 
